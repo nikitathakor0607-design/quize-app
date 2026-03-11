@@ -1,0 +1,101 @@
+/* src/style/Quiz.css */
+
+.quiz-wrapper {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #4834d4 0%, #686de0 50%, #f3f0ff 100%);
+  overflow: hidden;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.quiz-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(20px);
+  border-radius: 30px;
+  padding: 40px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 20px;
+}
+
+.progress-info span {
+  display: block;
+  font-weight: 800;
+  color: #130f40;
+  font-size: 1.2rem;
+}
+
+/* Circular Timer SVG */
+.timer-circle {
+  position: relative;
+  width: 50px; height: 50px;
+}
+
+.timer-circle svg {
+  width: 50px; height: 50px;
+  transform: rotate(-90deg);
+}
+
+.timer-circle circle {
+  fill: none;
+  stroke-width: 4;
+  stroke: #eee;
+}
+
+.timer-circle circle:nth-child(2) {
+  stroke: #6c5ce7;
+  stroke-dasharray: 125;
+  transition: stroke-dashoffset 1s linear;
+}
+
+.time-text {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: #6c5ce7;
+}
+
+.question-text {
+  font-size: 1.5rem;
+  color: #130f40;
+  margin-bottom: 30px;
+  line-height: 1.4;
+}
+
+.options-grid {
+  display: grid;
+  gap: 15px;
+}
+
+.option-btn {
+  background: #fff;
+  border: 2px solid #f1f2f6;
+  padding: 18px;
+  border-radius: 15px;
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2f3542;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.option-btn:hover {
+  border-color: #6c5ce7;
+  color: #6c5ce7;
+}
